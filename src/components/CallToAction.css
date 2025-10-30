@@ -1,0 +1,214 @@
+.cta-section {
+  background-color: #004466;
+
+  position: relative;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.cta-content {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+.cta-text {
+  grid-column: 1 / 7;
+  padding-right: 2.5rem;
+}
+
+.contact-form-container {
+  grid-column: 7 / 13;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--border-radius);
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.cta-text h3 {
+  color: var(--white);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.cta-benefits {
+  list-style-type: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.cta-benefits li {
+  padding-left: 1.8rem;
+  margin-bottom: 1rem;
+  position: relative;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.cta-benefits li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #00a6ff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(0, 166, 255, 0.6);
+}
+
+.testimonial {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  position: relative;
+  margin-top: 3rem;
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.testimonial::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 3rem;
+  color: var(--primary-blue);
+  opacity: 0.2;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  transition: var(--transition);
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #00a6ff;
+  box-shadow: 0 0 0 2px rgba(0, 166, 255, 0.25);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.btn-block {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btn-block:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  background: var(--gray);
+  box-shadow: none;
+}
+
+.form-success {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.success-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--white);
+  font-size: 2rem;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.form-success h3 {
+  color: var(--dark-blue);
+  margin-bottom: 1rem;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #d32f2f;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #d32f2f;
+}
+
+.info-message {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #1976d2;
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .cta-content {
+    max-width: 95vw;
+  }
+}
+
+@media (max-width: 991px) {
+  .cta-content {
+    grid-template-columns: 1fr;
+    max-width: 98vw;
+    gap: 2.5rem;
+  }
+  .cta-text, .contact-form-container {
+    grid-column: 1 / -1;
+  }
+  .cta-text {
+    padding-right: 0;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .cta-section {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  .cta-content {
+    gap: 1.5rem;
+    padding: 0 0.5rem;
+  }
+  .contact-form-container {
+    padding: 1.2rem 0.5rem;
+  }
+}
